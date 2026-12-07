@@ -1,0 +1,12 @@
+{
+  "name": "sumvip-tx-api",
+  "version": "1.0.0",
+  "description": "API SumVip: phien moi nhat, 20 phien gan nhat, health",
+  "main": "sumvip.js",
+  "scripts": {
+    "start": "node sumvip.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
